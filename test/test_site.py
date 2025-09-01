@@ -1,6 +1,6 @@
 import time
-from pages.homepage import HomePage
-from pages.product import ProductPage
+from homepage import HomePage
+from product import ProductPage
 
 def test_open_s6(browser):
     homepage = HomePage(browser)

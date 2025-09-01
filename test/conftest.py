@@ -9,6 +9,7 @@ def browser():
     options = webdriver.ChromeOptions()
     # options.page_load_strategy = "eager"
     options.add_argument("--incognito")
+    options.add_argument("--headless")
     service = Service(executable_path=ChromeDriverManager().install())
     browser = webdriver.Chrome(service=service, options=options)
     browser.maximize_window()
